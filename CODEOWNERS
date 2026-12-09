@@ -34,3 +34,6 @@ Gemfile.lock
 mix.exs
 mix.lock
 rebar.config
+
+# Runtime versions (repository root only; terraform/.tool-versions stays reviewed)
+/.tool-versions
